@@ -12,4 +12,4 @@ Your NIC may not support multiple modes at once. I have never seen such a NIC th
 |-----------|--------------------------------------------|-------------|-------------|------------------|
 | @foxpy    | Intel Corporation Wi-Fi 6 AX200 (rev 1a)   | `8086`      | `2723`      | Everything is OK, interface mode works parallel to station mode, wireshark prints sniffed packets in monitor mode |
 | @foxpy    | Intel Corporation Centrino Wireless-N 2200 | `8086`      | `0891`      | TODO |
-| @foxpy    | ASUSTek Computer, Inc. 802.11ac NIC        | `0b05`      | `184c`      | some kernel threads hang after attempt to add monitor mode interface |
+| @foxpy    | ASUSTek Computer, Inc. 802.11ac NIC        | `0b05`      | `184c`      | Some kernel threads hang after attempt to add monitor mode interface. Attempt to delete default station mode interface also hangs kernel. Driver for this NIC is cursed (I guess this NIC should be blacklisted) |
