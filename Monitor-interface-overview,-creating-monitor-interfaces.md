@@ -8,8 +8,8 @@ Your NIC may not support multiple modes at once. I have never seen such a NIC th
 
 # This article has been tested on:
 
-|Owner name | NIC name                                 | Vendor code | Device code | Comment          |
-|-----------|------------------------------------------|-------------|-------------|------------------|
-| @foxpy    | Intel Corporation Wi-Fi 6 AX200 (rev 1a) | `8086`      | `2723`      | Everything is OK, interface mode works parallel to station mode, wireshark prints sniffed packets in monitor mode |
-| @foxpy    | TODO: some old Intel Centrino            | TODO        | TODO        | TODO             |
-| @foxpy    | TODO: some asus nano-dongle              | TODO        | TODO        | TODO             |
+|Owner name | NIC name                                   | Vendor code | Device code | Comment          |
+|-----------|--------------------------------------------|-------------|-------------|------------------|
+| @foxpy    | Intel Corporation Wi-Fi 6 AX200 (rev 1a)   | `8086`      | `2723`      | Everything is OK, interface mode works parallel to station mode, wireshark prints sniffed packets in monitor mode |
+| @foxpy    | Intel Corporation Centrino Wireless-N 2200 | `8086`      | `0891`      | TODO |
+| @foxpy    | ASUSTek Computer, Inc. 802.11ac NIC        | `0b05`      | `184c`      | some kernel threads hang after attempt to add monitor mode interface |
