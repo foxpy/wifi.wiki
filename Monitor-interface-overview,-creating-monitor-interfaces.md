@@ -10,6 +10,6 @@ Your NIC may not support multiple modes at once. I have never seen such a NIC th
 
 |Owner name | NIC name                                 | Vendor code | Device code | Comment          |
 |-----------|------------------------------------------|-------------|-------------|------------------|
-| @foxpy    | Intel Corporation Wi-Fi 6 AX200 (rev 1a) | `8086`      | `2723`      | Everything is OK |
+| @foxpy    | Intel Corporation Wi-Fi 6 AX200 (rev 1a) | `8086`      | `2723`      | Everything is OK, interface mode works parallel to station mode, wireshark prints sniffed packets in monitor mode |
 | @foxpy    | TODO: some old Intel Centrino            | TODO        | TODO        | TODO             |
 | @foxpy    | TODO: some asus nano-dongle              | TODO        | TODO        | TODO             |
