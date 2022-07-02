@@ -6,8 +6,8 @@ To obtain a list of phy's and corresponding network interfaces use `iw dev | egr
 
 # This article has been tested on:
 
-|Owner name | NIC name                                 | Vendor code | Device code | Comment          |
-|-----------|------------------------------------------|-------------|-------------|------------------|
-| @foxpy    | Intel Corporation Wi-Fi 6 AX200 (rev 1a) | `8086`      | `2723`      | Everything is OK |
-| @foxpy    | TODO: some old Intel Centrino            | TODO        | TODO        | TODO             |
-| @foxpy    | TODO: some asus nano-dongle              | TODO        | TODO        | TODO             |
+|Owner name | NIC name                                   | Vendor code | Device code | Comment          |
+|-----------|--------------------------------------------|-------------|-------------|------------------|
+| @foxpy    | Intel Corporation Wi-Fi 6 AX200 (rev 1a)   | `8086`      | `2723`      | Everything is OK |
+| @foxpy    | Intel Corporation Centrino Wireless-N 2200 | `8086`      | `0891`      | Everything is OK |
+| @foxpy    | ASUSTek Computer, Inc. 802.11ac NIC        | `0b05`      | `184c`      | Everything is OK |
