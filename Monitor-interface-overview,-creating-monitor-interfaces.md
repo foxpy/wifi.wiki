@@ -4,7 +4,7 @@ Monitor interface can be created on any phy since Linux always supports monitor 
 
 ## Caveats
 
-Your NIC may not support multiple modes at once. I have never seen such a NIC though. You can always see combinations supported by your NIC using `iw list | egrep -A2 'interface combinations|Wiphy'`.
+Your NIC may not support multiple modes at once. You can always see combinations supported by your NIC using `iw list | egrep -A2 'interface combinations|Wiphy'`.
 
 # This article has been tested on:
 
