@@ -5,7 +5,7 @@ Monitor interface can be created on any phy since Linux always supports monitor 
 ## Caveats
 
 - your NIC may not support multiple modes at once. You can always see combinations supported by your NIC using `iw list | egrep -A2 'interface combinations|Wiphy'`.
-- a single NIC can only operate on a single channel at a moment of time. You will have to continiously switch channels in order to collect data from the whole frequency spectrum. To set `phy0` to channel 12, use `iw phy phy0 set channel 12`. You can also specify frequency if desired, e.g. to set `phy1` to frequency 2422 MHz, use `iw phy phy1 set freq 2422`.
+- a single NIC can only operate on a single channel at a moment of time. You will have to continiously switch channels in order to collect data from the whole frequency spectrum. For example, to set `phy0` to channel 12, use `iw phy phy0 set channel 12`. You can also specify frequency if desired, e.g. to set `phy1` to frequency 2422 MHz, use `iw phy phy1 set freq 2422`.
 
 # This article has been tested on:
 
